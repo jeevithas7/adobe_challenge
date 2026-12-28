@@ -1,0 +1,54 @@
+# Adobe India Hackathon – Week 1 Progress Report
+
+## 1. Baseline Assessment
+
+**Programming Language:** Python
+
+Completed an initial assessment covering:
+- Variables and data types
+- Input and output
+- Arithmetic operators
+- Conditional statements
+- Loops
+
+Identified minor syntax errors in input handling, comparison operators and loop ranges.
+
+## 2. Environment Setup
+
+- Verified Python installation.
+- Set up Visual Studio Code.
+- Verified Git installation.
+- Successfully executed a Python program.
+
+## 3. Day 3 – Variables, Data Types and Input/Output
+
+Completed five Python programs:
+1. Personal details input and display.
+2. Average of two numbers.
+3. Square of a number.
+4. Area of a rectangle.
+5. Celsius to Fahrenheit conversion.
+
+## 4. Day 4 – Conditional Statements and Loops
+
+Completed five Python programs:
+1. Even or odd number checking.
+2. Largest of three numbers.
+3. Printing numbers from 1 to 20.
+4. Sum of numbers from 1 to n.
+5. Multiplication table.
+
+## 5. Learning Outcomes
+
+- Improved understanding of Python syntax.
+- Practised variables and data types.
+- Applied conditional statements and loops.
+- Developed basic problem-solving skills.
+- Practised writing and organizing Python programs.
+
+## 6. Next Steps
+
+- Continue practising Python programming.
+- Improve logical thinking and problem-solving.
+- Learn Git and GitHub version control workflows.
+- Explore more advanced programming concepts.
